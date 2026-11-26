@@ -1,0 +1,107 @@
+:root {
+  --bg: #0511b0;
+  --card: #2a373c;
+  --ink: #f1ebe0;
+  --muted: #9fb0b3;
+  --wood: #c08a4f;
+  --ok: #7bc47f;
+  --bad: #e0645c;
+  --key: #394a50;
+}
+
+*{ box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+h1 { margin: 0; font-size: 2rem; color: #7dbdf2; 
+font-family: 'Times New Roman', Times, serif;}
+main {
+  width: 100%;
+  max-width: 560px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  height: fit-content;
+}
+
+h1 { margin: 0; font-size: 2rem; }
+
+/* Forca e boneco */
+svg { width: 200px; height: 220px; }
+.gallows { stroke: rgb(7, 240, 244); stroke-width: 6; stroke-linecap: round; fill: none; }
+.part { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; fill: none; display: none; }
+.part.show { display: inline; }
+
+/* Palavra */
+#word { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; min-height: 52px; }
+.slot {
+  width: 34px;
+  height: 46px;
+  border-bottom: 4px solid var(--ink);
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  line-height: 46px;
+}
+.slot.lost { color: var(--bad); }
+
+.info { color: var(--muted); text-align: center; }
+#wrong { color: var(--bad); min-height: 1.4em; letter-spacing: .15em; }
+
+/* Teclado */
+#kb {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(38px, 1fr));
+  gap: 6px;
+  width: 100%;
+}
+#kb button {
+  font: inherit;
+  font-size: 1.05rem;
+  padding: 9px 0;
+  border: 0;
+  border-radius: 6px;
+  background: var(--key);
+  color: var(--ink);
+  cursor: pointer;
+}
+#kb button:hover:not(:disabled) { outline: 2px solid var(--wood); }
+#kb button:disabled { cursor: default; opacity: .45; }
+#kb button.hit  { background: var(--ok);  color: #10200f; opacity: 1; }
+#kb button.miss { background: var(--bad); color: #fff;    opacity: .8; }
+
+/* Mensagem final */
+#msg { font-size: 1.4rem; font-weight: bold; min-height: 1.6em; text-align: center; }
+#msg.win  { color: var(--ok); }
+#msg.lose { color: var(--bad); }
+
+/* Botão de reiniciar */
+#again {
+  font: inherit;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--wood);
+  color: #00ffff;
+  cursor: pointer;
+  display: none;
+}
+#again.show { display: inline-block; }
+#dica {
+  background: #929bf5;
+  color: #1f1f1f;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}

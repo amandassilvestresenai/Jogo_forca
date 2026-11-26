@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogo da Forca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Salve o Boneco</h1>
+
+    <svg viewBox="0 0 200 220" aria-label="Boneco da forca">
+      <path class="gallows" d="M20 210 H120 M50 210 V15 H140 V40"/>
+      <circle id="p1" class="part" cx="140" cy="58" r="18"/>
+      <path id="p2" class="part" d="M140 76 V135"/>
+      <path id="p3" class="part" d="M140 90 L115 120"/>
+      <path id="p4" class="part" d="M140 90 L165 120"/>
+      <path id="p5" class="part" d="M140 135 L118 175"/>
+      <path id="p6" class="part" d="M140 135 L162 175"/>
+    </svg>
+
+    <div class="info">Vidas restantes: <strong id="lives">6</strong></div>
+    <div id="word" aria-live="polite"></div>
+    <div id="dica" class="info"></div>
+    <div id="wrong"></div>
+    <div id="msg" role="status"></div>
+    <div id="kb"></div>
+    <div class="info">Clique em uma letra ou digite no teclado.</div>
+    <button id="again" type="button">JOGAR NOVAMENTE</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -56,7 +56,7 @@ svg { width: 200px; height: 220px; }
 .slot.lost { color: var(--bad); }
 
 .info { color: var(--muted); text-align: center; }
-#wrong { color: var(--bad); min-height: 1.4em; letter-spacing: .15em; }
+#wrong { color: var(--bad); letter-spacing: .15em; }
 
 /* Teclado */
 #kb {
@@ -81,7 +81,7 @@ svg { width: 200px; height: 220px; }
 #kb button.miss { background: var(--bad); color: #fff;    opacity: .8; }
 
 /* Mensagem final */
-#msg { font-size: 1.4rem; font-weight: bold; min-height: 1.6em; text-align: center; }
+#msg { font-size: 1.4rem; font-weight: bold; text-align: center; }
 #msg.win  { color: var(--ok); }
 #msg.lose { color: var(--bad); }
 
